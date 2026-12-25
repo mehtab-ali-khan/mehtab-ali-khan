@@ -5,8 +5,6 @@
   <img width="100%" src="assets/header-light.svg" alt="Portrait of Mehtab Ali drawn in text characters, with a request moving through the stack around it: browser, API, queue, database, AI, commerce. Full-stack and AI developer, Lahore, Pakistan.">
 </picture>
 
-I build web products from the database to the browser, then deploy them myself. At Barq Dev I work on Shopify apps, and I'm the only developer on the current one, Pre-Exit Survey. I'm also studying for a Bachelor of Software Engineering, 2023 to 2027.
-
 ## Things I've built
 
 **[Material Book](https://materialbook.live)** &nbsp;·&nbsp; Paid client project. Inventory and accounting for a building-materials retailer with three shops, made to replace handwritten ledgers. Stock updates lock the row, so two sales can't oversell the same item. About 190 tests. Now in client testing.<br><sub>`Django` `PostgreSQL` `React` `Docker` `AWS EC2`</sub>
