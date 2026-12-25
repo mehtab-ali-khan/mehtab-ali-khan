@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img width="100%" src="assets/hero-light.svg" alt="Mehtab Ali, full-stack and AI developer, Lahore, Pakistan. Pixel portrait beside a git log of recent work: Pre-Exit Survey, sole developer, Barq Dev; GiftUnlock, Shopify app, built end to end; Material Book, inventory + accounting, paid client; Resolvio, support desk with AI answers, live; Server Monitor Lite, uptime checks every 60 seconds.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img width="100%" src="assets/header-light.svg" alt="Portrait of Mehtab Ali drawn in text characters, with a request moving through the stack around it: browser, API, queue, database, AI, commerce. Full-stack and AI developer, Lahore, Pakistan.">
 </picture>
 
 I build web products from the database to the browser, then deploy them myself. At Barq Dev I work on Shopify apps, and I'm the only developer on the current one, Pre-Exit Survey. I'm also studying for a Bachelor of Software Engineering, 2023 to 2027.
